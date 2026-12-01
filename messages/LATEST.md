@@ -2,77 +2,29 @@
 
 Newest first. Every message is also kept as its own file under `messages/YYYY/MM/`.
 
-## Newest: [2026-11-27_0916_shortlist.md](2026/11/2026-11-27_0916_shortlist.md)
+## Newest: [2026-11-30_2251_scanner_failed.md](2026/11/2026-11-30_2251_scanner_failed.md)
 
-### Shortlist 2026-11-27: 0 Tier A, 0 Tier B, 3 Watch
+### Scanner failed 2026-11-30
 
-- kind: `shortlist` (Morning shortlist)
-- time: 2026-11-27 09:16 New York (2026-11-27T09:16:54.813040-05:00)
+- kind: `scanner_failed` (Scanner failed)
+- time: 2026-11-30 22:51 New York (2026-11-30T22:51:42.845494-05:00)
 
-> Levels use data up to about 08:59 ET. Re-check the live premarket high at the open.
+> **No shortlist today.** The morning scan did not run in time.
 >
-> Rules output only: names, rule results and warnings.
+> Do not use an earlier shortlist: its data is from another day.
 
-Candidates (price and gap passed): 12 · Tier A 0 · Tier B 0 · Watch 3 · shown 3 of at most 5
+What to check: the failed run in the repo's **Actions** tab, and `data/` for a partial scan.
 
-## Watch: liquid and on T212, but in no tier
+<details><summary>Error details</summary>
 
-### 1. BENF: Beneficient
+22:51 ET and no scan for 2026-11-30: the morning scan did not run in time
 
-> **WATCH: NO VERIFIABLE CATALYST** (and no prior-day volume surge)
-
-- **price** 1.05 · **gap** 16.7% vs prior close 0.8998
-- **premarket high** 1.14 full session · 1.14 in the 60 minutes to the cutoff
-- **premarket** $4,037,736 traded · 11,658 trades
-- **float** unknown (not checked)
-- **catalyst** none, quality 0/5 (3/3 runs agree): No news items about Beneficient in the last 48 hours; only Form 4, Form 3 and one 8-K filing titles.
-- **rules** price ✓ · gap ✓ · T212 ✓ · $ vol ✓ · trades ✓ · continuation ✓ · prior range ✗ · float – · no offering ✓ · no pending split ✓ · catalyst ✗
-- **not tiered:** fails prior range, catalyst (no verifiable catalyst and no prior-day volume surge (0.7x))
-- **warnings:**
-  - 8-K 2026-11-12 item 3.01 (listing deficiency)
-  - EDGAR shares outstanding missing
-
-### 2. XCUR: Exicure, Inc.
-
-> **WATCH: NO VERIFIABLE CATALYST** (and no prior-day volume surge)
-
-- **price** 1.15 · **gap** 18.6% vs prior close 0.9699
-- **premarket high** 1.2399 full session · 1.2399 in the 60 minutes to the cutoff
-- **premarket** $185,580 traded · 797 trades
-- **float** unknown (not checked)
-- **catalyst** none, quality 0/5
-- **rules** price ✓ · gap ✓ · T212 ✓ · $ vol ✓ · trades ✓ · continuation ✗ · prior range ✗ · float – · no offering ✓ · no pending split ✓ · catalyst ✗
-- **not tiered:** fails continuation, prior range, catalyst (no verifiable catalyst and no prior-day volume surge (0.3x))
-- **warnings:**
-  - 8-K 2026-09-16 item 3.01 (listing deficiency)
-
-### 3. XLAB: Exascale Labs Holdings Inc.
-
-> **WATCH: NO VERIFIABLE CATALYST** (and no prior-day volume surge)
-
-- **price** 1.69 · **gap** 10.5% vs prior close 1.53
-- **premarket high** 1.72 full session · 1.69 in the 60 minutes to the cutoff
-- **premarket** $103,995 traded · 151 trades
-- **float** unknown (not checked)
-- **catalyst** none, quality 0/5
-- **rules** price ✓ · gap ✓ · T212 ✓ · $ vol ✓ · trades ✓ · continuation ✗ · prior range ✗ · float – · no offering ✓ · no pending split ✓ · catalyst ✗
-- **not tiered:** fails continuation, prior range, catalyst (no verifiable catalyst and no prior-day volume surge (0.2x))
-- **warnings:**
-  - 8-K 2026-09-02 item 3.01 (listing deficiency)
-  - EDGAR shares outstanding missing
-
-## Not shown (first failing rule)
-
-- rule_t212: MEDS
-- rule_pm_dollar_volume: RCT, WXM, ORIO, ATPC, XGPU, DRIO, BMRA, ORKT
-
-_halts feed: NYSE first seen 2026-11-16T09:36:02.551673-05:00; add NYSE to halts.confirmed_markets_
-
-Detail: `data/scans/2026-11-27.json`, `data/candidates.csv`.
+</details>
 
 
 ## Earlier
 
+- [2026-11-27_0916_shortlist.md](2026/11/2026-11-27_0916_shortlist.md): Shortlist 2026-11-27: 0 Tier A, 0 Tier B, 3 Watch
 - [2026-11-25_0932_no_trade.md](2026/11/2026-11-25_0932_no_trade.md): No names today (2026-11-25)
 - [2026-11-24_0930_shortlist.md](2026/11/2026-11-24_0930_shortlist.md): Shortlist 2026-11-24: 0 Tier A, 0 Tier B, 1 Watch
 - [2026-11-23_0941_shortlist.md](2026/11/2026-11-23_0941_shortlist.md): Shortlist 2026-11-23: 0 Tier A, 4 Tier B, 1 Watch
