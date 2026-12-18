@@ -2,12 +2,12 @@
 
 Newest first. Every message is also kept as its own file under `messages/YYYY/MM/`.
 
-## Newest: [2026-12-17_1325_scanner_failed.md](2026/12/2026-12-17_1325_scanner_failed.md)
+## Newest: [2026-12-18_1306_scanner_failed.md](2026/12/2026-12-18_1306_scanner_failed.md)
 
-### Scanner failed 2026-12-17
+### Scanner failed 2026-12-18
 
 - kind: `scanner_failed` (Scanner failed)
-- time: 2026-12-17 13:25 New York (2026-12-17T13:25:48.818786-05:00)
+- time: 2026-12-18 13:06 New York (2026-12-18T13:06:19.227351-05:00)
 
 > **No shortlist today.** The morning scan did not run in time.
 >
@@ -17,13 +17,14 @@ What to check: the failed run in the repo's **Actions** tab, and `data/` for a p
 
 <details><summary>Error details</summary>
 
-13:25 ET and no scan for 2026-12-17: the morning scan did not run in time
+13:06 ET and no scan for 2026-12-18: the morning scan did not run in time
 
 </details>
 
 
 ## Earlier
 
+- [2026-12-17_1325_scanner_failed.md](2026/12/2026-12-17_1325_scanner_failed.md): Scanner failed 2026-12-17
 - [2026-12-16_1642_scanner_failed.md](2026/12/2026-12-16_1642_scanner_failed.md): Scanner failed 2026-12-16
 - [2026-12-09_2308_scanner_failed.md](2026/12/2026-12-09_2308_scanner_failed.md): Scanner failed 2026-12-09
 - [2026-12-08_1905_scanner_failed.md](2026/12/2026-12-08_1905_scanner_failed.md): Scanner failed 2026-12-08
